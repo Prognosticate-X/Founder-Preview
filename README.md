@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/founder-icon.png" alt="Founder App Icon" width="128" />
+<img src="assets/founder-logo.png" alt="Founder App Icon" width="128" />
 
 # FOUNDER
 
