@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/founder-icon.png" alt="Founder App Icon" width="128" />
+
 # FOUNDER
 
 **Native macOS AI Personal Operating System & Cognitive Workbench**  
@@ -8,11 +10,25 @@
 [![Version](https://img.shields.io/badge/Version-0.2%20Beta-0A84FF?style=flat-square)](#)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2015%2B%20%7C%20Apple%20Silicon-1C1C1E?style=flat-square)](#)
 [![Stack](https://img.shields.io/badge/Built%20with-SwiftUI%20%C2%B7%20Metal%20%C2%B7%20MLX%20%C2%B7%20TypeScript-34C759?style=flat-square)](#)
-[![Author](https://img.shields.io/badge/Developer-Prognosticate%20X-AF52DE?style=flat-square)](#)
+[![Author](https://img.shields.io/badge/Developer-Prognosticate%20X-AF52DE?style=flat-square)](https://github.com/Prognosticate-X)
 
 [English](#-english) · [简体中文](#-简体中文)
 
 </div>
+
+---
+
+> ### ✨ Vision & Early Access
+>
+> My goal is to build a **Founder's Assistant** — empowering anyone to create something of their own, whether that is a highly effective life or an extraordinary piece of work.
+>
+> This is currently a **preview repository**. If you would like to join the **early beta**, please reach out via the email on my [GitHub profile](https://github.com/Prognosticate-X). I will stay in touch with every tester to gather the most authentic hands-on feedback and continuously refine Founder.
+
+> ### ✨ 愿景与提前内测
+>
+> 我的目标是打造一个**创始人助理**，所有人都可以借此创造出自己的东西——无论是高效的人生，还是令人惊叹的作品。
+>
+> 这里目前是**预览仓库**。如果你想要**提前内测**，请通过我 [GitHub 主页](https://github.com/Prognosticate-X)上的邮箱联系我，我会与每一个人保持联系，获取最真实的使用体验，进一步优化 Founder。
 
 ---
 
